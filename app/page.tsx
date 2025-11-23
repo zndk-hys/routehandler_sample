@@ -3,6 +3,7 @@
 import DatacacheSearch from "@/components/DatacacheSearch";
 import ForcestaticSearch from "@/components/ForcestaticSearch";
 import SimpleSearch from "@/components/SimpleSearch";
+import TanstackDatacacheSearch from "@/components/TanstackDatacacheSearch";
 import TanstackSimpleSearch from "@/components/TanstackSimpleSearch";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useState } from "react";
@@ -22,6 +23,7 @@ export default function Home() {
           <DatacacheSearch q={q} setJson={setJson} />
           {/* <ForcestaticSearch q={q} setJson={setJson} /> */}
           <TanstackSimpleSearch q={q} setJson={setJson} />
+          <TanstackDatacacheSearch q={q} setJson={setJson} />
           <textarea value={json} readOnly />
         </main>
       </div>
